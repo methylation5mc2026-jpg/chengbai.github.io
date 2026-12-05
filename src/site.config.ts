@@ -14,6 +14,7 @@ export const siteConfig = {
     { href: "/#news", label: "News" },
     { href: "/#education", label: "Education" },
     { href: "/#honors", label: "Honors" },
-    { href: "/#projects", label: "Projects" }
+    { href: "/#projects", label: "Projects" },
+    { href: "/collections/ai4bio-daily/", label: "AI4Bio日报" }
   ]
 };
